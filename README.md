@@ -24,6 +24,55 @@ devops: [Azure, Terraform, Docker, Kubernetes, CI/CD]
 motto: "If it isn't tested and automated, it isn't done."
 ```
 
+## ⭐ Featured: learn DevOps by doing
+
+Three free, hands-on projects (in Spanish) that run on your own machine with Docker. **No cloud account, no credit card.**
+
+<a href="https://github.com/SalmeronDevZone/azure-lab"><img src="assets/featured-azure.svg" alt="Azure Lab: a private Azure simulator to learn DevOps, with 13 levels and 47 self-grading labs" width="100%"/></a>
+
+<h3><a href="https://github.com/SalmeronDevZone/azure-lab">☁️ Azure Lab</a></h3>
+
+<p>
+  <a href="https://github.com/SalmeronDevZone/azure-lab/stargazers"><img src="https://img.shields.io/github/stars/SalmeronDevZone/azure-lab?style=for-the-badge&color=0078D4&label=stars" alt="GitHub stars"/></a>
+  <a href="https://github.com/SalmeronDevZone/azure-lab/forks"><img src="https://img.shields.io/github/forks/SalmeronDevZone/azure-lab?style=for-the-badge&color=0078D4&label=forks" alt="GitHub forks"/></a>
+</p>
+
+**A private Azure to break without fear.** The portal, a Cloud Shell (`az`, `kubectl`, `terraform`, `git`, `docker`), Azure DevOps with YAML pipelines, and an academy that checks every step while you work.
+
+<details>
+<summary><b>📸 See the portal and Cloud Shell</b></summary>
+<br/>
+<a href="https://github.com/SalmeronDevZone/azure-lab"><img src="https://raw.githubusercontent.com/SalmeronDevZone/azure-lab/main/docs/capturas/portal-cloud-shell.png" alt="Azure Lab: portal and Cloud Shell" width="100%"/></a>
+</details>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalmeronDevZone/curso-docker"><img src="assets/featured-docker.svg" alt="Docker course: nginx, web, API and PostgreSQL containers on two isolated networks"/></a>
+      <h3><a href="https://github.com/SalmeronDevZone/curso-docker">🐳 Docker course</a></h3>
+      <p><b>Understand what happens underneath.</b> One app grows from an anti-pattern into a production setup with a proxy, isolated networks and a database. Experiments that break on purpose, and exercises with solutions.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+        <img src="https://img.shields.io/badge/Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Compose"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="nginx"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalmeronDevZone/curso-terraform"><img src="assets/featured-terraform.svg" alt="Terraform course: five stages, 18 modules and 17 runnable labs on a simulated AWS"/></a>
+      <h3><a href="https://github.com/SalmeronDevZone/curso-terraform">🏗️ Terraform course</a></h3>
+      <p><b>Read on the left, run on the right.</b> Lessons with a real terminal built in, from the first <code>apply</code> to a full platform in two environments, with remote state, tests and CI/CD.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+        <img src="https://img.shields.io/badge/OpenTofu-B8860B?style=flat-square&logo=opentofu&logoColor=white" alt="OpenTofu"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+**🧭 Suggested path:** [Docker](https://github.com/SalmeronDevZone/curso-docker) → [Terraform](https://github.com/SalmeronDevZone/curso-terraform) → [Azure Lab](https://github.com/SalmeronDevZone/azure-lab)
+
 ## 🧪 What I do as a Data Engineer, with proof
 
 Every claim links to code you can run.
@@ -38,7 +87,7 @@ Every claim links to code you can run.
 | **Python for data**: pandas, generators, CDC, retries with backoff, API pagination, idempotent ingestion, transactional loads into SQL | [PythonProjects · exercises](https://github.com/SalmeronDevZone/PythonProjects/tree/main/ejercicios) · [Python + SQL](https://github.com/SalmeronDevZone/snake-data-lair/tree/main/ejercicios/python_sql) |
 | **Engineering habits**: tests and CI in every repository, Git workflows | [Git labs](https://github.com/SalmeronDevZone/GitHub/tree/main/ejercicios) · the green badges in each README |
 
-## 🚀 Featured work
+## 📊 Data engineering projects
 
 <table>
   <tr>
@@ -63,19 +112,14 @@ Every claim links to code you can run.
       </p>
     </td>
   </tr>
+</table>
+
+## 🎮 Just for fun
+
+<table>
   <tr>
+    <td width="50%" valign="top"><a href="https://salmerondevzone.github.io"><img src="assets/portfolio.png" alt="Jurassic Park DevOps Edition portfolio"/></a></td>
     <td width="50%" valign="top">
-      <a href="https://github.com/SalmeronDevZone/azure-lab"><img src="https://raw.githubusercontent.com/SalmeronDevZone/azure-lab/main/docs/capturas/portal-cloud-shell.png" alt="Azure Lab: Azure portal and Cloud Shell"/></a>
-      <h3><a href="https://github.com/SalmeronDevZone/azure-lab">☁️ Azure Lab</a> <sub>· the DevOps step</sub></h3>
-      <p><b>A private Azure to learn DevOps</b>: no account, no bill. Azure portal, Cloud Shell (<code>az</code>, <code>kubectl</code>, <code>terraform</code>, <code>git</code>, <code>docker</code>), Azure DevOps with YAML pipelines and a 13-level academy with 47 self-grading labs. Runs in Docker: <code>docker compose up -d --build</code>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://salmerondevzone.github.io"><img src="assets/portfolio.png" alt="Jurassic Park DevOps Edition portfolio"/></a>
       <h3><a href="https://salmerondevzone.github.io">🦖 Jurassic Park · DevOps Edition</a></h3>
       <p><b>My portfolio as a retro game</b>: the park's ops division keeping Isla Nublar online with Terraform, Kubernetes and Azure, built on a data-engineering past. Character sheet, stack inventory, missions map and a blameless post-mortem boss fight.</p>
       <p>
@@ -86,8 +130,6 @@ Every claim links to code you can run.
     </td>
   </tr>
 </table>
-
-## 🎮 Just for fun
 
 <a href="https://salmerondevzone.github.io/customer-service-from-hell/"><img src="assets/customer-service.png" alt="Customer Service From Hell: a pixel-art 2000s office with a CRT monitor running HelpDesk 2000" width="100%"/></a>
 
@@ -129,10 +171,12 @@ Every claim links to code you can run.
 
 | Repository | What's inside |
 | --- | --- |
+| [azure-lab](https://github.com/SalmeronDevZone/azure-lab) | Local Azure simulator to learn DevOps: portal, Cloud Shell, Azure DevOps and 47 labs |
+| [curso-docker](https://github.com/SalmeronDevZone/curso-docker) | Docker course in Spanish: 13 modules from the basics to a multi-container production project |
+| [curso-terraform](https://github.com/SalmeronDevZone/curso-terraform) | Terraform course in Spanish: 18 modules, 17 runnable labs and a built-in terminal, on a simulated AWS |
 | [Insight_Horizon](https://github.com/SalmeronDevZone/Insight_Horizon) | Medallion ETL pipeline with tests and CI, 8 challenges, analysis notebooks |
 | [snake-data-lair](https://github.com/SalmeronDevZone/snake-data-lair) | SQL across five engines, PL/SQL, 45 auto-graded SQL, pandas and Python + SQL exercises |
 | [PythonProjects](https://github.com/SalmeronDevZone/PythonProjects) | 10 Python data-engineering exercises, PySpark on Fabric, a Go data-quality CLI and a Go-for-data course |
-| [azure-lab](https://github.com/SalmeronDevZone/azure-lab) | Local Azure simulator to learn DevOps: portal, Cloud Shell, Azure DevOps and 47 labs |
 | [GitHub](https://github.com/SalmeronDevZone/GitHub) | 10 auto-graded Git labs, a Git cheat sheet and a guide for HR |
 | [bits-and-bytes](https://github.com/SalmeronDevZone/bits-and-bytes) | Layered C# apps with stored procedures, Java and Kotlin, 8 Java-for-data exercises |
 | [Customer Service From Hell](https://salmerondevzone.github.io/customer-service-from-hell/) | Browser game: a customer-service simulator with pixel art, synthesised sound, tests and CI/CD to GitHub Pages (play online; source private) |
